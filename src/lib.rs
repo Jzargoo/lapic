@@ -284,9 +284,11 @@ pub struct TimerLVT {
 	#[skip]
 	__: B3,
 	pub mask: B1,
-	pub timer_mode: B1,
 	#[skip]
-	__: B14,
+	__: B1,
+	pub timer_mode: B2,
+	#[skip]
+	__: B12,
 	#[skip]
 	__: B96,
 }
